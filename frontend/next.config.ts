@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: "/teamflow-next-laravel",
+  assetPrefix: "/teamflow-next-laravel/",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

@@ -1,5 +1,7 @@
 # TeamFlow
 
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=github)](https://zibasitecs-eng.github.io/teamflow-next-laravel/)
+
 A polished full-stack project management dashboard for modern product teams.
 
 ## Features
